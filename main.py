@@ -2,7 +2,7 @@ from pyscript import display, document
 
 starters = {
     "Venusaur": {"typing": "Grass/Poison", "number": 3, "mega": "Venusaurite"},
-    "Charizard": {"typing": "Fire/Flying", "number": 6, "mega": "Charizardite X and Charizardite Y"},
+    "Charizard": {"typing": "Fire/Flying", "number": 6, "mega": "Charizardite X//Charizardite Y"},
     "Blastoise": {"typing": "Water", "number": 9, "mega": "Blastoisinite"},
     "Meganium": {"typing": "Grass", "number": 154, "mega": "Meganiumite"},
     "Typhlosion": {"typing": "Fire", "number": 157, "mega": "No known Mega Stone."},
